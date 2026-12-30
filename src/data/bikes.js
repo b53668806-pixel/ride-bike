@@ -8,7 +8,7 @@ export const bikes = [
     price: 14800000,
     color: '#e8ebed',
     frame: '#a6a6a6',
-    rim: '#28282a',
+    rim: '#232326',
     wheels: '14/12',
     seat: 770,
     gears: 4,

@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowUp, ArrowUpRight } from 'lucide-react'
 import { nav } from './Header'
 import { go } from '../hooks/scroll'
-export const email = 'hello@ridecore.example'
+import { projectURL } from '../data/project'
 export default function Footer() {
   const url = encodeURIComponent(window.location.href)
   return (
@@ -17,8 +17,8 @@ export default function Footer() {
         </nav>
         <div>
           <span className="label">Контакты</span>
-          <a href={'mailto:' + email}>
-            {email}
+          <a href={projectURL + '/issues'} target="_blank" rel="noreferrer">
+            Обратная связь
             <ArrowUpRight size={15} />
           </a>
           <span>Ташкент, Узбекистан</span>

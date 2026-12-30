@@ -1,3 +1,4 @@
+import { configURL, readConfig } from '../data/configLink'
 import { useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { Check, RotateCcw, Plus, Minus, Rotate3d, Focus, Bookmark } from 'lucide-react'
@@ -27,11 +28,16 @@ export default function Configurator() {
   const [params] = useSearchParams(),
     controls = useRef()
   const [stored, setStored] = useState(savedConfig)
-  const [config, set] = useState(() =>
-    !params.has('model') && stored
-      ? stored
-      : defaultConfig(bikes.find((b) => b.id === params.get('model')) || bikes[2]),
-  )
+  const [config, set] = useState(() => readConfig(params, stored))
+  async function share() {
+    const url = configURL(config)
+    try {
+      await navigator.clipboard.writeText(url)
+      message('Ссылка на сборку скопирована.')
+    } catch {
+      window.prompt('Скопируйте ссылку на сборку', url)
+    }
+  }
   const [loaded, setLoaded] = useState(false),
     [failed, setFailed] = useState(false)
   const [status, message] = useState('')
@@ -159,6 +165,9 @@ export default function Configurator() {
         </div>
         <button className="btn" onClick={save}>
           Сохранить конфигурацию <Bookmark size={17} />
+        </button>
+        <button className="restore" onClick={share}>
+          Скопировать ссылку на сборку
         </button>
         {status && <p role="status">{status}</p>}
         {stored && (

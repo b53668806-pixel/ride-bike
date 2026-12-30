@@ -5,6 +5,7 @@ import SectionTitle from '../components/SectionTitle'
 import { technology } from '../data/bikes'
 export default function Technology() {
   const [idx, set] = useState(0)
+  const [open, expand] = useState(true)
   return (
     <section className="technology section">
       <div>
@@ -12,13 +13,19 @@ export default function Technology() {
         <div className="tabs">
           {technology.map((tech, i) => (
             <div key={tech.name}>
-              <button onClick={() => set(i)} aria-expanded={idx === i}>
+              <button
+                onClick={() => {
+                  expand(i !== idx || !open)
+                  set(i)
+                }}
+                aria-expanded={open && idx === i}
+              >
                 <span>0{i + 1}</span>
                 {tech.name}
-                {idx === i ? <Minus /> : <Plus />}
+                {open && idx === i ? <Minus /> : <Plus />}
               </button>
               <AnimatePresence>
-                {i === idx && (
+                {open && i === idx && (
                   <motion.div
                     initial={{ height: 0 }}
                     animate={{ height: 'auto' }}
