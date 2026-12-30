@@ -1,0 +1,10 @@
+node_modules/
+dist/
+output/
+.taste-skill/
+.playwright-cli/
+*.log
+.env*
+!.env.example
+
+.vercel/

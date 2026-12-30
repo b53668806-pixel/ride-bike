@@ -1,0 +1,541 @@
+@media (max-width: 1100px) {
+  .model-card {
+    width: 46vw;
+  }
+  .config {
+    grid-template-columns: minmax(0, 1fr) 350px;
+  }
+  .options {
+    padding: 24px;
+  }
+  .preview .scene {
+    position: absolute;
+    inset: 0;
+  }
+  .viewer-tools {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .technology {
+    gap: 3%;
+    grid-template-columns: 47% 50%;
+  }
+  .product img {
+    width: 121%;
+    margin-left: -8%;
+  }
+}
+@media (max-aspect-ratio: 114/100) {
+  .stage:before {
+    background-size:
+      100% 100%,
+      auto 100%;
+    height: calc(65% + 39vw);
+    background-position: center top;
+  }
+  .stage.simple:before {
+    height: 100%;
+  }
+  .stage .hero-copy h1 {
+    font-size: min(9vw, 8.8vh);
+  }
+}
+@media (max-width: 840px) {
+  .config {
+    display: block;
+  }
+  .preview {
+    height: clamp(365px, 58svh, 650px);
+    position: relative;
+    top: auto;
+  }
+  .options {
+    min-height: 0;
+    padding: 30px var(--pad) 58px;
+  }
+  .options .colors {
+    gap: 19px;
+  }
+  .colors button {
+    width: 36px;
+  }
+  .viewer-tools {
+    flex-direction: row;
+  }
+  .viewer-tools .circle {
+    width: 36px;
+    height: 36px;
+  }
+  .config-title h1 {
+    font-size: 46px;
+  }
+  .technology,
+  .story,
+  .contacts,
+  .product {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .technology .section-title {
+    margin-bottom: 15px;
+  }
+  .technology .tabs {
+    margin-top: 28px;
+  }
+  .cutaway {
+    height: 66vw;
+    min-height: 300px;
+  }
+  .cutaway span {
+    font-size: 12vw;
+  }
+  .tabs button {
+    padding: 18px 0;
+  }
+  .story img,
+  .contacts > img {
+    height: 80vw;
+    max-height: 570px;
+  }
+  .story > div {
+    grid-row: 1;
+  }
+  .story p {
+    max-width: none;
+  }
+  .story h2 {
+    font-size: clamp(42px, 9vw, 76px);
+  }
+  .track .model-card {
+    width: 69vw;
+  }
+  .card-bottom {
+    font-size: 12px;
+  }
+  .stats {
+    font-size: 13px;
+    gap: 16px;
+  }
+  .section-head {
+    margin-bottom: 25px;
+  }
+  .gallery {
+    height: 82svh;
+  }
+  .gallery .controls .circle,
+  .controls .circle,
+  footer .circle,
+  .expand {
+    width: 40px;
+    height: 40px;
+  }
+  .gallery h2 {
+    font-size: 7.6vw;
+  }
+  .footer-links {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    font-size: 14px;
+  }
+  .footer-links .circle {
+    justify-self: end;
+    align-self: end;
+  }
+  .contacts h1 {
+    font-size: 13vw;
+  }
+  .address {
+    font-size: 5vw;
+  }
+  .product {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding-top: calc(var(--head) + 60px);
+    gap: 0;
+  }
+  .product img {
+    width: 110%;
+    margin: -2% -5%;
+    order: -1;
+  }
+  .product .back {
+    top: calc(var(--head) + 25px);
+  }
+  .product p {
+    max-width: none;
+  }
+  .product:before {
+    height: calc(72vw + var(--head) + 50px);
+  }
+  .specs dl {
+    grid-template-columns: 1fr 1fr;
+  }
+  .specs dd {
+    font-size: 5vw;
+  }
+}
+@media (max-width: 660px) {
+  .page {
+    padding-top: calc(var(--head) + 44px);
+  }
+  .section {
+    padding-block: 58px;
+  }
+  .controls {
+    gap: 6px;
+  }
+  .section-head {
+    gap: 14px;
+  }
+  .section-title > .label {
+    margin-bottom: 12px;
+  }
+  .section-title h2 {
+    font-size: 10vw;
+  }
+  .track {
+    gap: 10px;
+  }
+  .track .model-card {
+    width: 83vw;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .model-card img {
+    width: 118%;
+    margin: -5% -9% 0;
+  }
+  .card-bottom {
+    padding-top: 15px;
+  }
+  .card-bottom b {
+    font-size: 15px;
+  }
+  .card-bottom span {
+    gap: 4px;
+  }
+  .catalog .section-head {
+    align-items: start;
+    flex-direction: column;
+  }
+  .catalog select {
+    font-size: 13px;
+    padding: 9px 12px;
+  }
+  .marquee > div span {
+    font-size: 8.5vw;
+  }
+  .marquee {
+    padding: 4vw 0;
+  }
+  .marquee i {
+    font-size: 6vw;
+    margin: 0 4vw;
+  }
+  .banner {
+    flex-direction: column;
+    align-items: start;
+    padding-block: 12vw;
+  }
+  .banner h2 {
+    font-size: 9vw;
+  }
+  .footer-links {
+    gap: 24px 15px;
+    font-size: 12px;
+  }
+  footer {
+    padding-block: 45px 22px;
+  }
+  .footer-logo {
+    margin: 12vw 0 7vw;
+  }
+  .legal {
+    font-size: 10px;
+  }
+  .photo-page {
+    min-height: 82svh;
+    padding-bottom: 12vw;
+  }
+  .photo-page.about {
+    background-position: 36% center;
+  }
+  .specs dl {
+    gap: 0 18px;
+    margin: 30px 0;
+  }
+  .specs dt {
+    font-size: 12px;
+  }
+  .specs dl div {
+    padding: 18px 0;
+  }
+  .specs .note {
+    font-size: 11px;
+    margin-top: 0;
+  }
+  .config-title {
+    top: 5%;
+  }
+  .config-title h1 {
+    font-size: 39px;
+    margin-top: 4px;
+  }
+  .preview {
+    height: clamp(355px, 103vw, 490px);
+  }
+  .viewer-tools {
+    font-size: 11px;
+  }
+  .viewer-tools span {
+    gap: 6px;
+  }
+  .options .colors {
+    gap: 15px;
+  }
+  .colors button {
+    width: 9vw;
+    max-width: 39px;
+  }
+  .contacts h1 {
+    margin-bottom: 35px;
+  }
+  .address {
+    font-size: 6.3vw;
+  }
+  .stage:before {
+    height: calc(65% + 43vw);
+  }
+}
+@media (max-height: 720px) and (max-width: 640px) {
+  .stage .hero-copy h1 {
+    font-size: 8vw;
+  }
+  .chapter {
+    top: calc(var(--head) + 43px);
+  }
+  .technical strong {
+    font-size: 8vw;
+  }
+  .technical li {
+    font-size: 11px;
+  }
+  .model-stamp {
+    bottom: 11%;
+  }
+}
+@media (max-width: 365px) {
+  .btn.head-btn {
+    font-size: 10px;
+    padding-inline: 9px;
+    gap: 3px;
+  }
+  .logo {
+    font-size: 18px;
+  }
+  .card-bottom b {
+    font-size: 14px;
+  }
+  .footer-links {
+    font-size: 11px;
+  }
+}
+.shade {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+  background: linear-gradient(90deg, #050505ed, #050505b8 24%, transparent 54%, transparent 86%, #05050595);
+}
+@media (min-aspect-ratio: 114/100) {
+  .chapter:not(.explode-title) {
+    transform: none;
+    translate: 0 -50%;
+  }
+  .hero-copy {
+    transform: none;
+    translate: 0 -45%;
+  }
+  .hero-copy h1 {
+    font-size: min(7.6vw, 12.5vh);
+    margin: 16px 0 30px;
+  }
+}
+@media (max-aspect-ratio: 114/100) {
+  .shade {
+    background: linear-gradient(#080808e0 2%, #080808bb 26%, transparent 48%);
+  }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .hero-copy h1 {
+    font-size: 10vh;
+    margin: 6px 0 10px;
+  }
+}
+@media (min-width: 841px) and (max-height: 900px) {
+  .options {
+    padding-block: clamp(16px, 2.4vh, 24px);
+  }
+  .finish,
+  .kits,
+  .total {
+    margin-top: clamp(12px, 2vh, 18px);
+  }
+  .finish > div:first-child {
+    margin-bottom: 10px;
+  }
+  .options select {
+    margin-top: 14px;
+    padding-block: 10px;
+  }
+  .kits {
+    padding-top: 14px;
+  }
+  .kits button {
+    padding-block: 8px;
+    margin-top: 7px;
+  }
+  .total strong {
+    margin-bottom: 12px;
+  }
+  .options .btn {
+    min-height: 46px;
+  }
+}
+.hero-copy .btn.outline {
+  background: #080808b5;
+}
+.hero-copy .btn.outline:hover {
+  background: #fff;
+}
+@media (min-aspect-ratio: 114/100) {
+  .technical {
+    top: 31%;
+  }
+}
+@media (max-height: 600px) and (min-aspect-ratio: 114/100) {
+  .technical {
+    top: 25%;
+  }
+  .technical strong {
+    font-size: 10vh;
+    padding: 6px 0;
+  }
+  .technical ul {
+    line-height: 1.55;
+  }
+}
+@media (max-aspect-ratio: 114/100) and (min-width: 641px) {
+  .stage .hero-copy h1 {
+    font-size: min(7vw, 6vh);
+  }
+}
+@media (max-width: 640px) and (max-aspect-ratio: 3/5) {
+  .stage .hero-copy h1 {
+    font-size: 12vw;
+  }
+}
+/* Keep controls and preview available together, including short laptop screens. */
+.config {
+  height: 100dvh;
+  overflow: hidden;
+  align-items: stretch;
+}
+.config .preview {
+  position: relative;
+  top: 0;
+  height: auto;
+  min-height: 0;
+}
+.config .options {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #555 #131313;
+  scroll-padding: 24px;
+}
+.viewer-tools {
+  pointer-events: none;
+}
+.viewer-tools button {
+  pointer-events: auto;
+}
+.options .btn {
+  min-height: 46px;
+}
+.options .restore {
+  padding: 8px 0;
+}
+@media (max-width: 840px) {
+  .config {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: min(40dvh, 94vw) minmax(0, 1fr);
+  }
+  .config .preview {
+    overflow: hidden;
+  }
+  .config .config-title {
+    left: 4vw;
+    top: 4%;
+  }
+  .config .config-title h1 {
+    font-size: clamp(26px, 7vw, 39px);
+  }
+  .config .config-title .label {
+    display: none;
+  }
+  .config .viewer-tools {
+    bottom: 10px;
+    left: 4vw;
+    right: 4vw;
+    flex-direction: row;
+  }
+  .config .viewer-tools .circle {
+    width: 34px;
+    height: 34px;
+  }
+  .config .options {
+    padding: 14px 5vw 32px;
+    border-top: 1px solid #333;
+  }
+  .config .option-head h2 {
+    font-size: 24px;
+  }
+  .config .options select {
+    margin: 10px 0 0;
+    padding: 10px;
+  }
+  .config .finish {
+    margin-top: 15px;
+  }
+  .config .finish > div:first-child {
+    margin-bottom: 9px;
+  }
+  .config .finish .colors {
+    justify-content: space-between;
+    max-width: 340px;
+    gap: 6px;
+  }
+  .config .colors button {
+    width: clamp(30px, 8vw, 38px);
+  }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .config {
+    grid-template-columns: minmax(0, 1fr) min(45vw, 330px);
+    grid-template-rows: 100%;
+  }
+  .config .viewer-tools span {
+    display: none;
+  }
+  .config .viewer-tools {
+    justify-content: flex-end;
+  }
+  .config .options {
+    padding: 14px;
+  }
+}

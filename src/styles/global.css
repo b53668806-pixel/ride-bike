@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  color: white;
+  font-family: 'Manrope Variable', sans-serif;
+}
+.stage {
+  height: 100svh;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+  background: #080808;
+}
+.stage:before,
+.studio:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, #080808ed, transparent 36%, transparent 72%, #050505ba),
+    url(/images/studio.webp) center/100% 100%;
+  z-index: -1;
+}
+.scene {
+  position: absolute;
+  inset: 0;
+}
+.giant {
+  font: 400 22.2vw/0.99 Anton;
+  text-align: center;
+  top: 16%;
+  position: absolute;
+  left: 0;
+  right: 0;
+  letter-spacing: -0.028em;
+  transform: skewX(-9deg) scaleX(1.16);
+  background: linear-gradient(175deg, #fff 16%, #e6e6e4 55%, #888 95%);
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.12em;
+}
